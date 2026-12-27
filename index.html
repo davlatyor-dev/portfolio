@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Davlatov Davlatyor — 2 yillik tajribaga ega kompyuter ilmlari o‘qituvchisi va frontend dasturchi portfoliosi. Onlayn do‘kon, biznes sahifa va interfeys namunalari.">
+  <meta property="og:title" content="Davlatov Davlatyor — Portfolio va Veb-loyihalar">
+  <meta property="og:description" content="Shaxsiy portfolio, onlayn do‘kon (NORA) va biznes sahifa (KVANT). Xorazm viloyati, Qo‘shko‘pir tumani.">
+  <meta name="theme-color" content="#F7F7F5">
+  <title>Davlatov Davlatyor — Portfolio va Veb-loyihalar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/styles/base.css">
+  <link rel="stylesheet" href="./src/styles/portfolio.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Asosiy mazmunga o‘tish</a>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- 3-Zone Top Bar Contract -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-mark">Davlatov Davlatyor</a>
+
+      <nav class="primary-nav" aria-label="Asosiy menyu">
+        <a href="#loyihalar" class="nav-link">Loyihalar</a>
+        <a href="#tajriba" class="nav-link">Tajriba</a>
+        <a href="./shop.html" class="nav-link">Onlayn do‘kon</a>
+        <a href="./business.html" class="nav-link">Biznes sahifa</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#aloqa" class="btn btn-primary btn-sm">Bog‘lanish</a>
+        <button
+          id="mobile-menu-open"
+          type="button"
+          class="mobile-menu-btn"
+          aria-label="Menyuni ochish"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="Mobil navigatsiya">
+    <div>
+      <div class="mobile-drawer-top">
+        <span class="brand-mark">Davlatov Davlatyor</span>
+        <button id="mobile-menu-close" type="button" class="icon-btn" aria-label="Menyuni yopish">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="#loyihalar">Loyihalar <span aria-hidden="true">→</span></a>
+        <a href="#tajriba">Tajriba <span aria-hidden="true">→</span></a>
+        <a href="./shop.html">NORA — Onlayn do‘kon <span aria-hidden="true">→</span></a>
+        <a href="./business.html">KVANT — Biznes sahifa <span aria-hidden="true">→</span></a>
+        <a href="#aloqa">Bog‘lanish <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="mobile-drawer-foot">
+      <a href="#aloqa" class="btn btn-primary" style="width: 100%;">Taklif yuborish</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Hero Split -->
+    <section class="pf-hero">
+      <div class="container">
+        <div class="pf-hero-split">
+          <div class="pf-hero-copy">
+            <p class="pf-role-line" data-hero-reveal>Kompyuter ilmlari o‘qituvchisi va Frontend dasturchi · Xorazm</p>
+            <h1 class="pf-hero-title" data-hero-reveal>
+              Tezkor, tushunarli va <span class="serif-accent">puxta</span> veb-saytlar yarataman.
+            </h1>
+            <p class="pf-hero-lead" data-hero-reveal>
+              Ushbu portfolioda ishga kirish va real mijozlar bilan ishlash uchun tayyorlangan 3 ta to‘liq loyiha jamlangan: shaxsiy portfolio, savatga ega onlayn do‘kon va korporativ biznes sahifa.
+            </p>
+            <div class="pf-hero-actions" data-hero-reveal>
+              <a href="#loyihalar" class="btn btn-primary">Loyihalarni ko‘rish</a>
+              <a href="#aloqa" class="text-link">Ish taklif qilish</a>
+            </div>
+          </div>
+
+          <div class="pf-hero-media media-frame" data-fallback-label="Dasturchi ish stoli" data-hero-reveal>
+            <img
+              src="./src/assets/images/hero_portfolio_studio_1798303190093.jpg"
+              alt="Minimalist ish stoli, noutbuk va dizayn daftarlari"
+              referrerPolicy="no-referrer"
+            >
+          </div>
+        </div>
+
+        <!-- 4-column metric strip below hero split -->
+        <div class="pf-metrics-row" data-reveal-group>
+          <div data-reveal-item>
+            <div class="pf-metric-val tnum">3 ta</div>
+            <div class="pf-metric-label">Jonli, to‘liq ishlaydigan sayt</div>
+          </div>
+          <div data-reveal-item>
+            <div class="pf-metric-val tnum">14+</div>
+            <div class="pf-metric-label">Moslashuvchan UI komponentlar</div>
+          </div>
+          <div data-reveal-item>
+            <div class="pf-metric-val tnum">98%</div>
+            <div class="pf-metric-label">Tezlik va qulaylik standarti</div>
+          </div>
+          <div data-reveal-item>
+            <div class="pf-metric-val tnum">2 yil</div>
+            <div class="pf-metric-label">O‘quv markazda kompyuter ilmlari o‘qituvchisi</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle Marquee Divider -->
+    <div class="pf-ribbon" aria-hidden="true">
+      <div class="pf-ribbon-track">
+        <span>Portfolio</span><span>·</span>
+        <span>Onlayn do‘kon (NORA)</span><span>·</span>
+        <span>Biznes sahifa (KVANT)</span><span>·</span>
+        <span>TypeScript va CSS Grid</span><span>·</span>
+        <span>Mobil moslashuvchanlik</span><span>·</span>
+        <span>Portfolio</span><span>·</span>
+        <span>Onlayn do‘kon (NORA)</span><span>·</span>
+        <span>Biznes sahifa (KVANT)</span><span>·</span>
+        <span>TypeScript va CSS Grid</span><span>·</span>
+        <span>Mobil moslashuvchanlik</span><span>·</span>
+      </div>
+    </div>
+
+    <!-- Selected Works — Bento Grid -->
+    <section id="loyihalar" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Tanlangan ishlar</p>
+            <h2 class="section-title">Amaliy veb-saytlar to‘plami</h2>
+            <p class="section-lead">
+              Har bir loyiha alohida maqsad, vizual uslub va to‘liq ishlaydigan foydalanuvchi oqimiga ega. Kartani bosib batafsil ma’lumot oling yoki jonli saytni oching.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Loyihalarni toifa bo‘yicha filtrlash">
+            <button type="button" class="filter-tab" data-filter-btn="all" aria-pressed="true">Barchasi</button>
+            <button type="button" class="filter-tab" data-filter-btn="shop" aria-pressed="false">Do‘kon</button>
+            <button type="button" class="filter-tab" data-filter-btn="business" aria-pressed="false">Biznes</button>
+            <button type="button" class="filter-tab" data-filter-btn="ui" aria-pressed="false">Interfeys</button>
+          </div>
+        </div>
+
+        <div class="pf-bento" data-reveal-group>
+          <!-- Card 1: Live Online Store -->
+          <article class="project-card span-7" data-project-card data-category="shop" data-reveal-item>
+            <div class="project-thumb media-frame" data-fallback-label="NORA Onlayn Do‘kon">
+              <img
+                src="./src/assets/images/hero_nora_store_1798303190444.jpg"
+                alt="NORA uy jihozlari va keramika onlayn do‘koni ko‘rinishi"
+                referrerPolicy="no-referrer"
+              >
+            </div>
+            <div class="project-body">
+              <div class="meta-line">
+                <span>Onlayn do‘kon</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="tnum">2026</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Jonli loyiha</span>
+              </div>
+              <h3 class="project-title">NORA — Minimalist uy jihozlari do‘koni</h3>
+              <p class="project-desc">
+                Qidiruv, toifa filtrlari, narx bo‘yicha saralash, mahsulot tafsilotlari oynasi, LocalStorage savati va buyurtma tasdiqlash qismiga ega to‘liq e-commerce sayt.
+              </p>
+              <div class="project-footer">
+                <a href="./shop.html" class="btn btn-primary btn-sm">Do‘konni ochish</a>
+                <button type="button" class="text-link" data-open-project="nora-shop">Batafsil ma’lumot</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Live Business Page -->
+          <article class="project-card span-5" data-project-card data-category="business" data-reveal-item>
+            <div class="project-thumb media-frame" data-fallback-label="KVANT Biznes Sahifa">
+              <img
+                src="./src/assets/images/hero_kvant_agency_1798303189691.jpg"
+                alt="KVANT raqamli agentlik ofisi va korporativ sahifasi"
+                referrerPolicy="no-referrer"
+              >
+            </div>
+            <div class="project-body">
+              <div class="meta-line">
+                <span>Biznes sahifa</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="tnum">2026</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Jonli loyiha</span>
+              </div>
+              <h3 class="project-title">KVANT — Raqamli agentlik sahifasi</h3>
+              <p class="project-desc">
+                Xizmatlar matritsasi, raqamli natijalar (case study), mijozlar fikrlari va tekshiriladigan ariza shakliga ega zamonaviy biznes landing page.
+              </p>
+              <div class="project-footer">
+                <a href="./business.html" class="btn btn-primary btn-sm">Sahifani ochish</a>
+                <button type="button" class="text-link" data-open-project="kvant-business">Batafsil ma’lumot</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Case Study UI -->
+          <article class="project-card span-6" data-project-card data-category="ui" data-reveal-item>
+            <div class="project-thumb">
+              <div class="visual-cover visual-cover-cobalt">
+                <svg viewBox="0 0 360 210" width="100%" height="100%" aria-hidden="true">
+                  <rect x="20" y="18" width="320" height="174" rx="12" fill="#ffffff" stroke="#c7d2fe"></rect>
+                  <rect x="42" y="42" width="90" height="10" rx="5" fill="#1e3a8a"></rect>
+                  <rect x="42" y="60" width="140" height="7" rx="3.5" fill="#cbd5e1"></rect>
+                  <rect x="248" y="42" width="70" height="24" rx="6" fill="#eff6ff" stroke="#bfdbfe"></rect>
+                  <line x1="42" y1="90" x2="318" y2="90" stroke="#e2e8f0"></line>
+                  <rect x="42" y="144" width="28" height="28" rx="4" fill="#dbeafe"></rect>
+                  <rect x="82" y="128" width="28" height="44" rx="4" fill="#93c5fd"></rect>
+                  <rect x="122" y="114" width="28" height="58" rx="4" fill="#3b82f6"></rect>
+                  <rect x="162" y="132" width="28" height="40" rx="4" fill="#bfdbfe"></rect>
+                  <rect x="202" y="104" width="28" height="68" rx="4" fill="#1d4ed8"></rect>
+                  <rect x="242" y="120" width="28" height="52" rx="4" fill="#60a5fa"></rect>
+                  <rect x="282" y="96" width="28" height="76" rx="4" fill="#1e3a8a"></rect>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="meta-line">
+                <span>Interfeys tizimi</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="tnum">2025</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Konsepsiya</span>
+              </div>
+              <h3 class="project-title">Moliya — Shaxsiy budjet interfeysi</h3>
+              <p class="project-desc">
+                Daromad va xarajatlarni qulay kuzatish uchun jadvallar, grafiklar va tezkor filtrlardan iborat boshqaruv paneli dizayni.
+              </p>
+              <div class="project-footer">
+                <button type="button" class="text-link" data-open-project="moliya-ui">Loyiha tafsilotlari</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Case Study UI -->
+          <article class="project-card span-6" data-project-card data-category="ui" data-reveal-item>
+            <div class="project-thumb">
+              <div class="visual-cover visual-cover-sand">
+                <svg viewBox="0 0 360 210" width="100%" height="100%" aria-hidden="true">
+                  <rect x="24" y="20" width="312" height="170" rx="12" fill="#faf9f6" stroke="#d6d3cb"></rect>
+                  <rect x="42" y="38" width="128" height="134" rx="8" fill="#e7e3d8"></rect>
+                  <path d="M58 148 L96 98 L126 130 L144 112 L156 148 Z" fill="#5e5b54" opacity="0.4"></path>
+                  <circle cx="76" cy="70" r="12" fill="#d4cfc3"></circle>
+                  <rect x="190" y="42" width="110" height="11" rx="5" fill="#1c1917"></rect>
+                  <rect x="190" y="62" width="128" height="7" rx="3.5" fill="#a8a29e"></rect>
+                  <rect x="190" y="76" width="96" height="7" rx="3.5" fill="#d6d3d1"></rect>
+                  <line x1="190" y1="100" x2="318" y2="100" stroke="#e7e5e4"></line>
+                  <rect x="190" y="114" width="58" height="14" rx="4" fill="#d6d3cb"></rect>
+                  <rect x="190" y="140" width="128" height="30" rx="6" fill="#262b23"></rect>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="meta-line">
+                <span>Interfeys tizimi</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="tnum">2025</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Konsepsiya</span>
+              </div>
+              <h3 class="project-title">Safar — Mehmonxona bron qilish oqimi</h3>
+              <p class="project-desc">
+                Sayohat va mehmonxona tanlash jarayonini 3 ta aniq bosqichga keltiruvchi tezkor va tushunarli mobil-mos interfeys.
+              </p>
+              <div class="project-footer">
+                <button type="button" class="text-link" data-open-project="safar-ui">Loyiha tafsilotlari</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Experience Ledger -->
+    <section id="tajriba" class="section-block pf-ledger-sec">
+      <div class="container">
+        <div class="pf-ledger-grid">
+          <div>
+            <p class="section-kicker">Ko‘nikmalar</p>
+            <h2 class="section-title">Qanday vazifalarni bajaraman</h2>
+            <p class="section-lead">
+              Kichik g‘oyadan boshlab to‘liq ishlaydigan, barcha ekranlarda to‘g‘ri ko‘rinadigan va foydalanuvchiga qulay saytgacha bo‘lgan jarayonni mustaqil olib boraman.
+            </p>
+          </div>
+
+          <div class="pf-skill-list" data-reveal-group>
+            <div class="pf-skill-row" data-reveal-item>
+              <span class="pf-skill-num tnum">01.</span>
+              <div>
+                <h3>Frontend Dasturlash</h3>
+                <p>Semantik HTML5, zamonaviy CSS Grid/Flexbox, toza TypeScript va React bilan tezkor hamda ishonchli interfeyslar yozaman.</p>
+                <div class="pf-skill-stack">HTML5 · CSS3 · TypeScript · React · Vite</div>
+              </div>
+            </div>
+
+            <div class="pf-skill-row" data-reveal-item>
+              <span class="pf-skill-num tnum">02.</span>
+              <div>
+                <h3>UI/UX va Dizayn Tizimlari</h3>
+                <p>Ranglar muvozanati, tipografika iyerarxiyasi va qayta ishlatiluvchi komponentlar tizimini ishlab chiqaman.</p>
+                <div class="pf-skill-stack">Figma · Tipografika · Rang tizimlari · Prototiplash</div>
+              </div>
+            </div>
+
+            <div class="pf-skill-row" data-reveal-item>
+              <span class="pf-skill-num tnum">03.</span>
+              <div>
+                <h3>Tezlik va Adaptivlik</h3>
+                <p>Mobil telefonlardan tortib keng monitorlargacha barcha qurilmalarda birdek sifatli ishlash va yuqori yuklanish tezligini ta’minlayman.</p>
+                <div class="pf-skill-stack">Responsive Design · Accessibility · SEO asoslari</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: clamp(48px, 6vw, 72px);">
+          <h3 style="font-size: 20px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 18px;">Tajriba va shaxsiy ma’lumotlar</h3>
+          <div class="pf-exp-list" data-reveal-group>
+            <div class="pf-exp-row" data-reveal-item>
+              <div class="pf-exp-period tnum">2 yillik tajriba</div>
+              <div>
+                <div class="pf-exp-role">Kompyuter ilmlari bo‘yicha o‘qituvchi</div>
+                <div class="pf-exp-company">O‘quv markazda dars berish, amaliy kompyuter savodxonligi va dasturlash asoslarini o‘rgatish</div>
+              </div>
+              <div class="pf-exp-place">Qo‘shko‘pir, Xorazm</div>
+            </div>
+            <div class="pf-exp-row" data-reveal-item>
+              <div class="pf-exp-period tnum">2025 — hozir</div>
+              <div>
+                <div class="pf-exp-role">Veb-dasturlash va portfolio loyihalar</div>
+                <div class="pf-exp-company">Shaxsiy portfolio, NORA onlayn do‘koni va KVANT biznes sahifasini ishlab chiqish</div>
+              </div>
+              <div class="pf-exp-place">Masofaviy / Ofis</div>
+            </div>
+            <div class="pf-exp-row" data-reveal-item>
+              <div class="pf-exp-period tnum">23.02.2003</div>
+              <div>
+                <div class="pf-exp-role">Tug‘ilgan sana va manzil</div>
+                <div class="pf-exp-company">Xorazm viloyati, Qo‘shko‘pir tumani</div>
+              </div>
+              <div class="pf-exp-place">O‘zbekiston</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="aloqa" class="section-block">
+      <div class="container">
+        <div class="pf-contact-grid">
+          <div>
+            <p class="section-kicker">Aloqa</p>
+            <h2 class="section-title">Hamkorlik yoki ish taklifi bormi?</h2>
+            <p class="section-lead">
+              Jamoangizga mas’uliyatli frontend dasturchi kerak bo‘lsa yoki yangi sayt loyihasini muhokama qilmoqchi bo‘lsangiz, qisqacha xabar qoldiring.
+            </p>
+
+            <div class="pf-contact-details">
+              <div class="pf-contact-item">
+                <span>Telefon</span>
+                <a href="tel:+998900902266" class="tnum">+998 90 090 22 66</a>
+              </div>
+              <div class="pf-contact-item">
+                <span>Elektron pochta</span>
+                <a href="mailto:davlatyordavlatov@gmail.com">davlatyordavlatov@gmail.com</a>
+                <a href="mailto:biznes0902266@gmail.com" style="font-size:15px;font-weight:500;color:var(--ink-muted);margin-top:2px;">biznes0902266@gmail.com</a>
+              </div>
+              <div class="pf-contact-item">
+                <span>Telegram</span>
+                <a href="https://t.me/Ibn_umar01" target="_blank" rel="noopener noreferrer">@Ibn_umar01</a>
+              </div>
+              <div class="pf-contact-item">
+                <span>Manzil va tug‘ilgan sana</span>
+                <strong>Xorazm viloyati, Qo‘shko‘pir tumani · <span class="tnum">23.02.2003</span></strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="pf-form-card" id="pf-form-wrap">
+            <form id="pf-contact-form" class="form-grid" novalidate>
+              <div class="field">
+                <label for="pf-name">Ismingiz</label>
+                <input id="pf-name" name="name" type="text" placeholder="Masalan: Jasur Alimov" required>
+                <span id="pf-name-error" class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="pf-email">Elektron pochta</label>
+                <input id="pf-email" name="email" type="email" placeholder="jasur@kompaniya.uz" required>
+                <span id="pf-email-error" class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="field field-full">
+                <label for="pf-message">Xabar</label>
+                <textarea id="pf-message" name="message" placeholder="Lavozim, loyiha yoki hamkorlik haqida qisqacha yozing..." required></textarea>
+                <span id="pf-message-error" class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="field field-full">
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Xabarni yuborish</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Lightbox Modal -->
+  <div id="lightbox-backdrop" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="modal-dialog">
+      <button id="lightbox-close" type="button" class="icon-btn modal-close" aria-label="Oynani yopish">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+      <div id="lightbox-content" class="lightbox-body"></div>
+    </div>
+  </div>
+
+  <!-- Quiet Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Davlatov Davlatyor</div>
+          <p class="footer-desc">
+            Kompyuter ilmlari bo‘yicha 2 yillik tajribaga ega o‘qituvchi hamda zamonaviy veb-saytlar yaratuvchisi.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Bo‘limlar</h4>
+          <ul>
+            <li><a href="#loyihalar">Loyihalar</a></li>
+            <li><a href="#tajriba">Tajriba</a></li>
+            <li><a href="#aloqa">Bog‘lanish</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Jonli saytlar</h4>
+          <ul>
+            <li><a href="./index.html">1. Shaxsiy Portfolio</a></li>
+            <li><a href="./shop.html">2. NORA — Onlayn do‘kon</a></li>
+            <li><a href="./business.html">3. KVANT — Biznes sahifa</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Bog‘lanish</h4>
+          <ul>
+            <li><a href="tel:+998900902266" class="tnum">+998 90 090 22 66</a></li>
+            <li><a href="mailto:davlatyordavlatov@gmail.com">davlatyordavlatov@gmail.com</a></li>
+            <li><a href="https://t.me/Ibn_umar01" target="_blank" rel="noopener noreferrer">Telegram: @Ibn_umar01</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Davlatov Davlatyor. Barcha huquqlar himoyalangan.</span>
+        <span>Xorazm viloyati, Qo‘shko‘pir tumani · <span class="tnum">23.02.2003</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/portfolio.ts"></script>
+</body>
+</html>

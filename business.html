@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KVANT — mahalliy bizneslar uchun konversiyali veb-saytlar, reklama tizimlari, CRM va jarayonlarni avtomatlashtirish agentligi.">
+  <meta property="og:title" content="KVANT — Biznes uchun Mijoz Oqimi va Avtomatlashtirish">
+  <meta property="og:description" content="Veb-sayt, lid generatsiyasi, CRM avtomatlashtirish va analitika xizmatlari.">
+  <meta name="theme-color" content="#FFFFFF">
+  <title>KVANT — Biznes uchun Raqamli Tizimlar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/styles/base.css">
+  <link rel="stylesheet" href="./src/styles/business.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Asosiy mazmunga o‘tish</a>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- 3-Zone Top Bar Contract -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./business.html" class="brand-mark brand-mark-corp">KVANT</a>
+
+      <nav class="primary-nav" aria-label="Asosiy menyu">
+        <a href="#xizmatlar" class="nav-link">Xizmatlar</a>
+        <a href="#natijalar" class="nav-link">Natijalar</a>
+        <a href="#jarayon" class="nav-link">Jarayon</a>
+        <a href="./index.html" class="nav-link">Portfolio</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#ariza" class="btn btn-primary btn-sm">Audit so‘rash</a>
+        <button
+          id="mobile-menu-open"
+          type="button"
+          class="mobile-menu-btn"
+          aria-label="Menyuni ochish"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="Mobil navigatsiya">
+    <div>
+      <div class="mobile-drawer-top">
+        <span class="brand-mark brand-mark-corp">KVANT</span>
+        <button id="mobile-menu-close" type="button" class="icon-btn" aria-label="Menyuni yopish">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="#xizmatlar">Xizmatlar <span aria-hidden="true">→</span></a>
+        <a href="#natijalar">Natijalar <span aria-hidden="true">→</span></a>
+        <a href="#jarayon">Jarayon <span aria-hidden="true">→</span></a>
+        <a href="./index.html">Portfolio sayti <span aria-hidden="true">→</span></a>
+        <a href="./shop.html">NORA — Onlayn do‘kon <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="mobile-drawer-foot">
+      <a href="#ariza" class="btn btn-primary" style="width:100%;">Bepul audit so‘rash</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Hero Proposition -->
+    <section class="biz-hero">
+      <div class="container">
+        <div class="biz-hero-top">
+          <div>
+            <p class="biz-kicker" data-hero-reveal>B2B va xizmat ko‘rsatish bizneslari uchun · Toshkent</p>
+            <h1 class="biz-hero-title" data-hero-reveal>
+              Mijoz oqimi va savdo jarayonlarini tizimli yo‘lga qo‘yamiz.
+            </h1>
+          </div>
+          <div class="biz-hero-aside" data-hero-reveal>
+            <p>
+              Veb-saytdan tortib CRM avtomatlashtirishgacha: murojaatlarni yo‘qotmasdan qayta ishlash va reklama xarajatlarini aniq raqamlar bilan nazorat qilish tizimlarini quramiz.
+            </p>
+            <a href="#ariza" class="btn btn-primary">Bepul audit so‘rash</a>
+          </div>
+        </div>
+
+        <div class="biz-hero-media media-frame" data-fallback-label="KVANT jamoasi ofisi" data-hero-reveal>
+          <img
+            src="./src/assets/images/hero_kvant_agency_1798303189691.jpg"
+            alt="Zamonaviy shisha oynali ofisda strategiya muhokama qilayotgan jamoa"
+            referrerPolicy="no-referrer"
+          >
+        </div>
+
+        <!-- Full-width proof strip -->
+        <div class="biz-proof-strip" data-reveal-group>
+          <div data-reveal-item>
+            <div class="biz-stat-val tnum">+142%</div>
+            <div class="biz-stat-label">O‘rtacha murojaatlar o‘sishi (6 oyda)</div>
+          </div>
+          <div data-reveal-item>
+            <div class="biz-stat-val tnum">42 ta</div>
+            <div class="biz-stat-label">Ishga tushirilgan savdo tizimlari</div>
+          </div>
+          <div data-reveal-item>
+            <div class="biz-stat-val tnum">3.8×</div>
+            <div class="biz-stat-label">Reklama budjetining o‘rtacha qaytishi</div>
+          </div>
+          <div data-reveal-item>
+            <div class="biz-stat-val tnum">14 kun</div>
+            <div class="biz-stat-label">Birinchi tizimni topshirish muddati</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities (Asymmetric Bento) -->
+    <section id="xizmatlar" class="section-block biz-services-sec">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Xizmatlar</p>
+            <h2 class="section-title">Biznes o‘sishi uchun to‘rtta asosiy yo‘nalish</h2>
+            <p class="section-lead">
+              Har bir xizmat aniq o‘lchanadigan ko‘rsatkich va savdo natijasiga bog‘langan.
+            </p>
+          </div>
+        </div>
+
+        <div class="biz-bento" data-reveal-group>
+          <article class="service-card span-7" data-reveal-item>
+            <div>
+              <div class="service-index tnum">01.</div>
+              <h3>Veb-sayt va Konversiya Tuzilmasi</h3>
+              <p>
+                Shunchaki chiroyli sahifa emas, balki tashrif buyuruvchini aniq taklif, isbotlangan natijalar va qulay ariza shakli orqali mijozga aylantiruvchi tezkor saytlar yaratamiz.
+              </p>
+            </div>
+            <div class="service-outcome" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+              <span>Natija: 2–3 barobar yuqori konversiya</span>
+              <button type="button" class="text-link" data-pick-service="Veb-sayt va konversiya">Tanlash</button>
+            </div>
+          </article>
+
+          <article class="service-card span-5" data-reveal-item>
+            <div>
+              <div class="service-index tnum">02.</div>
+              <h3>Lid Generatsiyasi va Reklama</h3>
+              <p>
+                Google, Meta va Telegram kanallarida faqat maqsadli auditoriyani jalb qiluvchi reklama kampaniyalarini sozlaymiz va har bir arizaning tannarxini kuzatamiz.
+              </p>
+            </div>
+            <div class="service-outcome" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+              <span>Natija: barqaror kunlik murojaatlar</span>
+              <button type="button" class="text-link" data-pick-service="Reklama va lid generatsiyasi">Tanlash</button>
+            </div>
+          </article>
+
+          <article class="service-card span-5" data-reveal-item>
+            <div>
+              <div class="service-index tnum">03.</div>
+              <h3>CRM va Avtomatlashtirish</h3>
+              <p>
+                Sayt, Telegram va qo‘ng‘iroqlardan kelgan barcha arizalarni yagona CRM bazasiga ulaymiz, menejerlarga avtomatik vazifa beramiz va eslatmalar sozlaymiz.
+              </p>
+            </div>
+            <div class="service-outcome" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+              <span>Natija: birorta ariza yo‘qolmaydi</span>
+              <button type="button" class="text-link" data-pick-service="CRM va avtomatlashtirish">Tanlash</button>
+            </div>
+          </article>
+
+          <article class="service-card span-7" data-reveal-item>
+            <div>
+              <div class="service-index tnum">04.</div>
+              <h3>Analitika va Savdo Nazorati</h3>
+              <p>
+                Qaysi reklama kanali foyda keltirayotganini, qaysi menejer qancha savdo qilayotganini aniq ko‘rsatib beruvchi sodda hisobot panellarini yo‘lga qo‘yamiz.
+              </p>
+            </div>
+            <div class="service-outcome" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+              <span>Natija: aniq raqamlarga asoslangan qarorlar</span>
+              <button type="button" class="text-link" data-pick-service="Analitika va strategiya">Tanlash</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof / Case Studies -->
+    <section id="natijalar" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Isbotlangan natijalar</p>
+            <h2 class="section-title">Hamkor kompaniyalar ko‘rsatkichlari</h2>
+            <p class="section-lead">
+              Oxirgi 12 oy ichida amalga oshirilgan loyihalardan uchta amaliy namuna.
+            </p>
+          </div>
+        </div>
+
+        <div class="cases-grid" data-reveal-group>
+          <article class="case-card" data-reveal-item>
+            <div class="meta-line">
+              <span>Stomatologiya tarmog‘i</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span class="tnum">6 oy</span>
+            </div>
+            <div class="case-metric tnum">+142%</div>
+            <div class="case-metric-sub">Sifatli bemor murojaatlari</div>
+            <p class="case-summary">
+              Eski sahifa o‘rniga tezkor yozilish sahifasi, aniq xizmat narxlari va CRM integratsiyasi joriy qilindi. Natijada qo‘ng‘iroqlarga javob berish vaqti 45 daqiqadan 4 daqiqaga tushdi.
+            </p>
+            <div class="case-quote">
+              “Avval arizalarning uchdan bir qismi daftarda qolib ketardi. Endi har bir murojaat ko‘z oldimizda va oylik tushum barqaror o‘sdi.”
+              <div class="case-author"><strong>Azizbek Tursunov</strong> · Direktor, Nur Med Klinika</div>
+            </div>
+          </article>
+
+          <article class="case-card" data-reveal-item>
+            <div class="meta-line">
+              <span>Qurilish materiallari B2B</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span class="tnum">4 oy</span>
+            </div>
+            <div class="case-metric tnum">3.8×</div>
+            <div class="case-metric-sub">Reklama xarajatining qaytishi</div>
+            <p class="case-summary">
+              Ulgurji xaridorlar uchun alohida katalog va narx so‘rash shakli yaratildi. Maqsadsiz qo‘ng‘iroqlar keskin kamayib, yirik shartnomalar ulushi oshdi.
+            </p>
+            <div class="case-quote">
+              “Reklama budjetini oshirmasdan turib, sifatli ulgurji buyurtmalar sonini ikki barobar ko‘paytira oldik.”
+              <div class="case-author"><strong>Nodira Saidova</strong> · Tijorat rahbari, StroyLine</div>
+            </div>
+          </article>
+
+          <article class="case-card" data-reveal-item>
+            <div class="meta-line">
+              <span>Til o‘quv markazi</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span class="tnum">3 oy</span>
+            </div>
+            <div class="case-metric tnum">−60%</div>
+            <div class="case-metric-sub">Operatorlarning qo‘lda ishlash vaqti</div>
+            <p class="case-summary">
+              Telegram va saytdan kelgan arizalarni guruhlarga avtomatik ajratish hamda sinov darsiga eslatma yuborish tizimi sozlandi.
+            </p>
+            <div class="case-quote">
+              “O‘quvchilar sinov darsiga kelish ko‘rsatkichi sezilarli oshdi, xodimlarimiz esa jadval to‘ldirish o‘rniga mijozlar bilan muloqotga ko‘proq vaqt ajratmoqda.”
+              <div class="case-author"><strong>Bekzod Xolmatov</strong> · Ta’sischi, SpeakUp Academy</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Band -->
+    <section id="jarayon" class="section-block biz-process-sec">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Ish jarayoni</p>
+            <h2 class="section-title">Aniq va shaffof to‘rt bosqich</h2>
+            <p class="section-lead">
+              Har bir bosqich uchun muddat va kutilayotgan natija oldindan kelishiladi.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-grid" data-reveal-group>
+          <div class="process-step" data-reveal-item>
+            <div class="process-step-num tnum">01</div>
+            <h3>Tahlil va audit</h3>
+            <p>Mavjud sayt, reklama va savdo bo‘limingizdagi yo‘qotish nuqtalarini 1–2 kun ichida aniqlaymiz.</p>
+          </div>
+          <div class="process-step" data-reveal-item>
+            <div class="process-step-num tnum">02</div>
+            <h3>Tuzilma va dizayn</h3>
+            <p>Aniq taklif, sahifa tuzilmasi va savdo oqimini (funnel) prototip ko‘rinishida tasdiqlaymiz.</p>
+          </div>
+          <div class="process-step" data-reveal-item>
+            <div class="process-step-num tnum">03</div>
+            <h3>Ishga tushirish</h3>
+            <p>Saytni kodga o‘tkazamiz, CRM va analitikani ulaymiz hamda reklama sinovini boshlaymiz.</p>
+          </div>
+          <div class="process-step" data-reveal-item>
+            <div class="process-step-num tnum">04</div>
+            <h3>Kuzatuv va o‘sish</h3>
+            <p>Haftalik raqamlar asosida konversiyani yaxshilab, foydali kanallarni kengaytiramiz.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lead Capture Form -->
+    <section id="ariza" class="section-block">
+      <div class="container">
+        <div class="biz-contact-grid">
+          <div>
+            <p class="section-kicker">Bepul audit</p>
+            <h2 class="section-title">Loyihangiz bo‘yicha aniq reja oling</h2>
+            <p class="section-lead">
+              Qisqacha ma’lumot qoldiring — biz saytingiz va savdo jarayoningizni ko‘rib chiqib, 2 ish soati ichida bog‘lanamiz.
+            </p>
+
+            <div class="biz-direct-list">
+              <div class="biz-direct-row">
+                <span>Telefon</span>
+                <a href="tel:+998900902266" class="tnum">+998 90 090 22 66</a>
+              </div>
+              <div class="biz-direct-row">
+                <span>Elektron pochta</span>
+                <a href="mailto:biznes0902266@gmail.com">biznes0902266@gmail.com</a>
+              </div>
+              <div class="biz-direct-row">
+                <span>Telegram</span>
+                <a href="https://t.me/Ibn_umar01" target="_blank" rel="noopener noreferrer">@Ibn_umar01</a>
+              </div>
+              <div class="biz-direct-row">
+                <span>Manzil</span>
+                <strong>Xorazm viloyati, Qo‘shko‘pir tumani</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="biz-contact-card" id="biz-form-card">
+            <form id="biz-lead-form" class="form-grid" novalidate>
+              <div class="field">
+                <label for="biz-name">Ismingiz</label>
+                <input id="biz-name" type="text" placeholder="Masalan: Akmal Rustamov" required>
+                <span id="biz-name-error" class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="biz-company">Kompaniya nomi</label>
+                <input id="biz-company" type="text" placeholder="Kompaniya yoki loyiha" required>
+                <span id="biz-company-error" class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="biz-phone">Telefon raqam</label>
+                <input id="biz-phone" type="tel" placeholder="+998 90 123 45 67" required>
+                <span id="biz-phone-error" class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="biz-service">Qaysi xizmat kerak?</label>
+                <select id="biz-service">
+                  <option value="Veb-sayt va konversiya">Veb-sayt va konversiya</option>
+                  <option value="Reklama va lid generatsiyasi">Reklama va lid generatsiyasi</option>
+                  <option value="CRM va avtomatlashtirish">CRM va avtomatlashtirish</option>
+                  <option value="Analitika va strategiya">Analitika va strategiya</option>
+                </select>
+                <span class="field-error"></span>
+              </div>
+              <div class="field field-full">
+                <label for="biz-note">Vazifa haqida qisqacha (ixtiyoriy)</label>
+                <textarea id="biz-note" placeholder="Qaysi sohada ishlaysiz va qanday natija kutmoqdasiz?"></textarea>
+              </div>
+              <div class="field field-full">
+                <button type="submit" class="btn btn-primary" style="width:100%;">Bepul auditga yozilish</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Quiet Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand brand-mark-corp">KVANT</div>
+          <p class="footer-desc">
+            Mahalliy bizneslar uchun konversiyali veb-saytlar, reklama va CRM avtomatlashtirish xizmatlari.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Bo‘limlar</h4>
+          <ul>
+            <li><a href="#xizmatlar">Xizmatlar</a></li>
+            <li><a href="#natijalar">Natijalar</a></li>
+            <li><a href="#jarayon">Jarayon</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Boshqa namunalar</h4>
+          <ul>
+            <li><a href="./index.html">1. Shaxsiy Portfolio</a></li>
+            <li><a href="./shop.html">2. NORA — Onlayn do‘kon</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Aloqa</h4>
+          <ul>
+            <li><a href="tel:+998900902266" class="tnum">+998 90 090 22 66</a></li>
+            <li><a href="mailto:biznes0902266@gmail.com">biznes0902266@gmail.com</a></li>
+            <li><a href="https://t.me/Ibn_umar01" target="_blank" rel="noopener noreferrer">Telegram: @Ibn_umar01</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 KVANT Digital Agency.</span>
+        <span>Davlatov Davlatyor portfoliosi tarkibidagi namuna biznes sahifa.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/business.ts"></script>
+</body>
+</html>
